@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Ritika 💖</title>
+<style>
+body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(to bottom, #ffe6ea, #fff);
+    font-family: 'Segoe UI', sans-serif;
+    overflow: hidden;
+    text-align: center;
+}
+
+h1 {
+    color: #d6336c;
+    margin-top: 20px;
+}
+
+.scene {
+    position: relative;
+    width: 100%;
+    height: 80vh;
+}
+
+/* Cat */
+.cat {
+    position: absolute;
+    top: 45%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 120px;
+}
+
+/* Roses */
+.rose {
+    position: absolute;
+    font-size: 45px;
+    cursor: pointer;
+    animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+    100% { transform: translateY(0); }
+}
+
+/* Message box */
+.message {
+    position: fixed;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: white;
+    padding: 18px 25px;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+    font-size: 20px;
+    color: #b02a37;
+    display: none;
+    max-width: 80%;
+}
+</style>
+</head>
+<body>
+
+<h1>Happy Valentine’s Day, Ritika 💘</h1>
+<p>Click a rose 🌹</p>
+
+<div class="scene">
+
+    <!-- Cat -->
+    <div class="cat">🐱</div>
+
+    <!-- Roses -->
+    <div class="rose" style="top:15%; left:20%;" onclick="showMessage(1)">🌹</div>
+    <div class="rose" style="top:20%; left:70%;" onclick="showMessage(2)">🌹</div>
+    <div class="rose" style="top:60%; left:15%;" onclick="showMessage(3)">🌹</div>
+    <div class="rose" style="top:65%; left:75%;" onclick="showMessage(4)">🌹</div>
+    <div class="rose" style="top:35%; left:85%;" onclick="showMessage(5)">🌹</div>
+
+</div>
+
+<!-- Messages -->
+<div class="message" id="msg1">🌹 Ritika, you make my world softer, warmer, and brighter.</div>
+<div class="message" id="msg2">🌹 Every smile of yours feels like home to me.</div>
+<div class="message" id="msg3">🌹 Loving you is my favorite feeling in the world.</div>
+<div class="message" id="msg4">🌹 I don’t need forever — just every day with you.</div>
+<div class="message" id="msg5">🌹 Ritika, will you be my Valentine? 💖</div>
+
+<script>
+function showMessage(num) {
+    document.querySelectorAll('.message').forEach(m => m.style.display = 'none');
+    document.getElementById('msg' + num).style.display = 'block';
+}
+</script>
+
+</body>
+</html>
